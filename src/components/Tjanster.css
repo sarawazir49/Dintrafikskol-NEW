@@ -1,0 +1,51 @@
+.tjanster-page { width: 100%; padding: 50px 60px 80px; background: #fff; color: #111; }
+.tjanster-head { text-align: center; max-width: 700px; margin: 0 auto 36px; }
+.tjanster-head h1 { font-size: 3rem; margin: 14px 0 10px; letter-spacing: -1px; }
+.tjanster-head h1 span { color: #e60000; }
+.tjanster-head p { color: #777; font-size: 1.1rem; line-height: 1.6; }
+.steg-box { max-width: 1100px; margin: 0 auto 40px; background: #111; color: #fff; border-radius: 28px; padding: 32px; }
+.steg-box h2 { text-align: center; margin: 0 0 24px; font-size: 1.5rem; }
+.steg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.steg { background: #222; border-radius: 18px; padding: 20px; text-align: center; }
+.steg b { display: inline-block; width: 44px; height: 44px; line-height: 44px; border-radius: 50%; background: #fff; color: #111; font-size: 18px; margin-bottom: 10px; }
+.steg-red { background: #e60000 !important; }
+.steg-red b { background: #fff; color: #e60000; }
+.steg h4 { margin: 0 0 6px; font-size: 16px; }
+.steg p { color: #bbb; font-size: 13px; line-height: 1.5; margin: 0; }
+.steg-red p { color: #ffe0e0; }
+.tjanster-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 1200px; margin: 0 auto; }
+.tjanst-card { background: #f8f9fb; border: 1px solid #eee; border-radius: 24px; padding: 28px; position: relative; display: flex; flex-direction: column; transition: 0.2s; }
+.tjanst-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); background: #fff; }
+.tjanst-tag { position: absolute; top: 18px; right: 18px; background: #111; color: #fff; padding: 5px 10px; border-radius: 999px; font-size: 10px; font-weight: 800; }
+.tjanst-icon { font-size: 42px; margin: 8px 0 12px; }
+.tjanst-card h3 { margin: 0 0 8px; font-size: 1.3rem; }
+.tjanst-desc { color: #666; line-height: 1.5; font-size: 14px; margin: 0 0 16px; min-height: 62px; }
+.tjanst-meta { display: flex; gap: 12px; font-size: 13px; font-weight: 700; color: #555; padding-bottom: 16px; border-bottom: 1px solid #e5e5e5; margin-bottom: 16px; }
+.tjanst-card ul { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.tjanst-card ul li::before { content: "✅ "; }
+.btn-red { background: #e60000; color: #fff; padding: 15px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-block; text-align: center; }
+.btn-light { background: #eee; color: #111; padding: 15px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-block; text-align: center; }
+.btn-dark-tjanst { background: #111; color: #fff; padding: 15px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-block; text-align: center; }
+.btn-full { width: 100%; margin-top: auto; }
+.tjanster-cta { max-width: 900px; margin: 60px auto 0; background: #f8f9fb; border: 1px solid #eee; border-radius: 28px; padding: 44px 30px; text-align: center; }
+.tjanster-cta h2 { font-size: 2rem; margin: 0 0 10px; }
+.tjanster-cta p { color: #666; margin: 0 0 24px; }
+.cta-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 900px) { .tjanster-grid { grid-template-columns: repeat(2, 1fr); } .steg-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) {
+  .tjanster-page { padding: 30px 20px 50px; }
+  .tjanster-grid { grid-template-columns: 1fr; }
+  .steg-grid { grid-template-columns: 1fr; }
+  .tjanster-head h1 { font-size: 2.2rem; }
+  .tjanst-desc { min-height: auto; }
+}
+[data-theme="dark"] .tjanster-page { background: #111; color: #fff; }
+[data-theme="dark"] .tjanster-head p { color: #aaa; }
+[data-theme="dark"] .tjanst-card { background: #1e1e1e; border-color: #333; }
+[data-theme="dark"] .tjanst-card:hover { background: #222; }
+[data-theme="dark"] .tjanst-desc { color: #aaa; }
+[data-theme="dark"] .tjanst-meta { border-color: #333; color: #aaa; }
+[data-theme="dark"] .btn-dark-tjanst { background: #fff; color: #111; }
+[data-theme="dark"] .btn-light { background: #333; color: #fff; }
+[data-theme="dark"] .tjanster-cta { background: #1e1e1e; border-color: #333; }
+[data-theme="dark"] .tjanster-cta p { color: #aaa; }

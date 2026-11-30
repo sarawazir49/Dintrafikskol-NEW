@@ -1,0 +1,88 @@
+/* ===== NAVBAR - NEW - CLEAN - MODERN ===== */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #eee;
+}
+.nav-inner {
+  max-width: 100%;
+  padding: 0 60px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 900; font-size: 18px; color: #111; text-decoration: none;
+  line-height: 1; white-space: nowrap;
+}
+.nav-logo small { display: block; font-weight: 600; font-size: 11px; color: #888; letter-spacing: 0.5px; }
+.logo-badge {
+  background: #e60000; color: #fff;
+  width: 42px; height: 42px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px; font-weight: 900;
+}
+.nav-links { display: flex; gap: 6px; }
+.nav-links a {
+  color: #444; text-decoration: none; font-weight: 600; font-size: 14.5px;
+  padding: 9px 14px; border-radius: 999px; transition: 0.2s;
+}
+.nav-links a:hover { background: #f2f2f2; color: #111; }
+.nav-right { display: flex; align-items: center; gap: 14px; }
+.nav-phone { color: #111; font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap; }
+.nav-cta {
+  background: #111; color: #fff !important;
+  padding: 11px 20px; border-radius: 999px;
+  font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap;
+}
+.nav-cta:hover { background: #e60000; }
+
+/* ===== DARK MODE - NAVBAR ===== */
+[data-theme="dark"] .nav { background: rgba(17,17,17,0.92); border-color: #2a2a2a; }
+[data-theme="dark"] .nav-logo { color: #fff; }
+[data-theme="dark"] .nav-logo small { color: #999; }
+[data-theme="dark"] .nav-links a { color: #ccc; }
+[data-theme="dark"] .nav-links a:hover { background: #2a2a2a; color: #fff; }
+[data-theme="dark"] .nav-phone { color: #fff; }
+[data-theme="dark"] .nav-cta { background: #fff; color: #111 !important; }
+[data-theme="dark"] .nav-cta:hover { background: #e60000; color: #fff !important; }
+
+/* ===== FLOATING DARK MODE BUTTON  ===== */
+.theme-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: #111;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  display: flex; align-items: center; justify-content: center;
+  transition: 0.2s;
+}
+.theme-float:hover { transform: scale(1.1); background: #e60000; }
+.theme-float:active { transform: scale(0.95); }
+
+/* Dark mode - floating button becomes white */
+[data-theme="dark"] .theme-float { background: #fff; color: #111; box-shadow: 0 10px 30px rgba(255,255,255,0.2); }
+
+/* ===== MOBILE - NAVBAR ===== */
+@media (max-width: 768px) {
+  .nav-inner { padding: 0 20px; height: 64px; }
+  .nav-links { display: none; } /* Hide links on mobile  */
+  .nav-phone { display: none; }
+  .nav-logo { font-size: 16px; }
+  .theme-float { bottom: 18px; right: 18px; width: 52px; height: 52px; }
+}

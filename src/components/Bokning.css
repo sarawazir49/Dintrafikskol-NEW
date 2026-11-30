@@ -1,0 +1,48 @@
+.bokning-page { width: 100%; padding: 50px 60px 80px; background: #fff; color: #111; }
+.bokning-head { text-align: center; margin-bottom: 40px; }
+.bokning-head h1 { font-size: 3rem; margin: 14px 0 10px; letter-spacing: -1px; }
+.bokning-head h1 span { color: #e60000; }
+.bokning-head p { color: #777; font-size: 1.1rem; }
+.bokning-grid { display: grid; grid-template-columns: 1.4fr 0.6fr; gap: 30px; max-width: 1100px; margin: 0 auto; align-items: start; }
+.bokning-form { background: #f8f9fb; border: 1px solid #eee; border-radius: 24px; padding: 32px; }
+.bokning-form h3 { margin: 0 0 20px; font-size: 1.3rem; }
+.bokning-form label { display: block; font-weight: 700; font-size: 13px; margin: 16px 0 6px; }
+.bokning-form input, .bokning-form select, .bokning-form textarea { width: 100%; padding: 14px 16px; border: 1px solid #ddd; border-radius: 12px; font-size: 15px; background: #fff; outline: none; font-family: inherit; }
+.bokning-form input:focus, .bokning-form select:focus, .bokning-form textarea:focus { border-color: #e60000; box-shadow: 0 0 0 3px #ffe0e0; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.btn-red { background: #e60000; color: #fff; padding: 16px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-block; border: none; cursor: pointer; font-size: 16px; }
+.btn-light { background: #eee; color: #111; padding: 16px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-block; }
+.btn-full { width: 100%; margin-top: 24px; }
+.form-note { text-align: center; color: #888; font-size: 13px; margin-top: 12px; }
+.bokning-side { display: flex; flex-direction: column; gap: 20px; position: sticky; top: 90px; }
+.price-card { background: #111; color: #fff; border-radius: 24px; padding: 28px; }
+.price-card span { font-size: 11px; letter-spacing: 2px; color: #aaa; font-weight: 800; }
+.price-card h2 { font-size: 2.8rem; margin: 8px 0 4px; }
+.price-card p { color: #ccc; margin: 0 0 18px; }
+.price-card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+.info-card { background: #fff; border: 1px solid #eee; border-radius: 24px; padding: 28px; }
+.info-card h3 { margin: 0 0 12px; }
+.info-card p { color: #666; line-height: 1.6; font-size: 14px; }
+.bokning-success { max-width: 600px; margin: 0 auto; text-align: center; background: #f8f9fb; border-radius: 28px; padding: 50px 30px; }
+.success-icon { font-size: 70px; }
+.bokning-success h1 { font-size: 2.2rem; margin: 16px 0 10px; }
+.success-box { background: #fff; border: 1px solid #eee; border-radius: 16px; padding: 20px; text-align: left; margin: 24px 0; }
+.success-box p { margin: 8px 0; }
+.success-note { color: #777; margin-bottom: 24px; }
+.bokning-success .btn-light { margin-left: 10px; }
+@media (max-width: 768px) {
+  .bokning-page { padding: 30px 20px 50px; }
+  .bokning-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .bokning-side { position: static; }
+  .bokning-head h1 { font-size: 2.2rem; }
+}
+[data-theme="dark"] .bokning-page { background: #111; color: #fff; }
+[data-theme="dark"] .bokning-head p { color: #aaa; }
+[data-theme="dark"] .bokning-form { background: #1e1e1e; border-color: #333; }
+[data-theme="dark"] .bokning-form input, [data-theme="dark"] .bokning-form select, [data-theme="dark"] .bokning-form textarea { background: #2a2a2a; border-color: #444; color: #fff; }
+[data-theme="dark"] .info-card { background: #1e1e1e; border-color: #333; }
+[data-theme="dark"] .info-card p { color: #aaa; }
+[data-theme="dark"] .bokning-success { background: #1e1e1e; }
+[data-theme="dark"] .success-box { background: #2a2a2a; border-color: #444; }
+[data-theme="dark"] .success-note { color: #aaa; }

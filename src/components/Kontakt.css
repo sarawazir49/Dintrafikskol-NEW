@@ -1,0 +1,54 @@
+.kontakt-page { width: 100%; padding: 50px 60px 80px; background: #fff; color: #111; }
+.kontakt-head { text-align: center; max-width: 700px; margin: 0 auto 40px; }
+.kontakt-head h1 { font-size: 3rem; margin: 14px 0 10px; letter-spacing: -1px; }
+.kontakt-head h1 span { color: #e60000; }
+.kontakt-head p { color: #777; font-size: 1.1rem; line-height: 1.6; }
+.kontakt-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 28px; max-width: 1150px; margin: 0 auto; align-items: start; }
+.kontakt-info { display: flex; flex-direction: column; gap: 18px; }
+.info-big { background: #111; color: #fff; border-radius: 24px; padding: 28px; }
+.info-big h3 { margin: 0 0 10px; font-size: 1.3rem; }
+.info-big p { color: #bbb; line-height: 1.6; font-size: 14px; margin: 0 0 20px; }
+.info-big p b { color: #fff; }
+.info-cards { display: flex; flex-direction: column; gap: 12px; }
+.info-mini { display: flex; gap: 14px; align-items: center; background: #f8f9fb; border: 1px solid #eee; border-radius: 16px; padding: 16px; text-decoration: none; color: #111; transition: 0.2s; }
+.info-mini:hover { background: #fff; box-shadow: 0 10px 25px rgba(0,0,0,0.06); transform: translateY(-2px); }
+.mini-icon { font-size: 26px; width: 46px; height: 46px; background: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.info-mini div { display: flex; flex-direction: column; }
+.info-mini div b { font-size: 15px; }
+.info-mini div span { color: #888; font-size: 13px; margin-top: 2px; }
+.info-social { background: #f8f9fb; border: 1px solid #eee; border-radius: 20px; padding: 20px; }
+.info-social h4 { margin: 0 0 12px; }
+.social-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.soc { background: #fff; border: 1px solid #eee; padding: 10px 16px; border-radius: 999px; text-decoration: none; color: #111; font-weight: 600; font-size: 13px; }
+.kontakt-form { background: #f8f9fb; border: 1px solid #eee; border-radius: 24px; padding: 30px; }
+.kontakt-form h3 { margin: 0 0 4px; font-size: 1.3rem; }
+.form-sub { color: #888; font-size: 14px; margin: 0 0 10px; }
+.kontakt-form label { display: block; font-weight: 700; font-size: 13px; margin: 16px 0 6px; }
+.kontakt-form input, .kontakt-form select, .kontakt-form textarea { width: 100%; padding: 14px 16px; border: 1px solid #ddd; border-radius: 12px; font-size: 15px; background: #fff; outline: none; font-family: inherit; }
+.kontakt-form input:focus, .kontakt-form select:focus, .kontakt-form textarea:focus { border-color: #e60000; box-shadow: 0 0 0 3px #ffe0e0; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.btn-red { background: #e60000; color: #fff; padding: 15px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-block; border: none; cursor: pointer; font-size: 15px; text-align: center; }
+.btn-light { background: #eee; color: #111; padding: 15px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-block; }
+.btn-full { width: 100%; margin-top: 22px; }
+.form-note { text-align: center; color: #888; font-size: 13px; margin-top: 12px; }
+.map-box { max-width: 1150px; margin: 30px auto 0; border-radius: 20px; overflow: hidden; border: 1px solid #eee; }
+.kontakt-success { max-width: 600px; margin: 0 auto; text-align: center; background: #f8f9fb; border-radius: 28px; padding: 50px 30px; }
+.success-icon { font-size: 70px; }
+.kontakt-success h1 { font-size: 2.2rem; margin: 16px 0 10px; }
+.success-note { color: #777; line-height: 1.6; margin: 18px 0 24px; }
+.kontakt-success .btn-light { margin-left: 10px; }
+@media (max-width: 768px) {
+  .kontakt-page { padding: 30px 20px 50px; }
+  .kontakt-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .kontakt-head h1 { font-size: 2.2rem; }
+}
+[data-theme="dark"] .kontakt-page { background: #111; color: #fff; }
+[data-theme="dark"] .kontakt-head p { color: #aaa; }
+[data-theme="dark"] .info-mini, [data-theme="dark"] .info-social, [data-theme="dark"] .kontakt-form { background: #1e1e1e; border-color: #333; color: #fff; }
+[data-theme="dark"] .mini-icon { background: #2a2a2a; }
+[data-theme="dark"] .info-mini div span, [data-theme="dark"] .form-sub, [data-theme="dark"] .form-note, [data-theme="dark"] .success-note { color: #aaa; }
+[data-theme="dark"] .soc { background: #2a2a2a; border-color: #444; color: #fff; }
+[data-theme="dark"] .kontakt-form input, [data-theme="dark"] .kontakt-form select, [data-theme="dark"] .kontakt-form textarea { background: #2a2a2a; border-color: #444; color: #fff; }
+[data-theme="dark"] .kontakt-success { background: #1e1e1e; }
+[data-theme="dark"] .map-box { border-color: #333; }
